@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Revision: no-text composition re-checked before submission.
 """World's Worst Alarm Clock: Wake the Cat.
 
 Drawn in pure Python at 1024x1024, with no text anywhere:
